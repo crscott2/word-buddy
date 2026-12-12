@@ -50,7 +50,7 @@
 - SW cache `word-buddy-v2.2`.
 
 
-Public GitHub Pages PWA for Chris’s kid on **iPad in landscape**: crafty spelling games with Savvas myView Grade 1 levels.
+Public GitHub Pages PWA for **iPad in landscape**: crafty spelling and sight-word games with early-elementary word levels.
 
 ## v2.1
 - **Parrot Spell** (third home game, 🦜 Polly the felt parrot): pick a week on the shared level map → the word is spoken (en-US `speechSynthesis`, icon-only replay; tapping Polly also replays) → empty letter slots + big letter tiles (the word's letters shuffled + 2 distractors for words of ≤3 letters, 3 otherwise). Tap tiles in order: correct tile flies into the slot with the correct chime; wrong tile wiggles back with the soft miss sound (no penalty); after 2 misses on the same slot the right tile glows. Apostrophes/hyphens are pre-filled. Word done → spoken again + Polly reward (hop & flap, backflip, cracker chomp, party-hat dance, feather/star burst) → next word. Green progress bar only.
